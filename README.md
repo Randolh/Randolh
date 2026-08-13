@@ -5,9 +5,9 @@
     ¡Hello there!
   <br><br>
 
-[![](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:estuardotecun@gmail.com) [![](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1199924127360876544) [![](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/randolh-estuardo-tec%C3%BAn-542b4b3a4/)
+[![](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=estuardotecun@gmail.com) [![](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1199924127360876544) [![](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/randolh-estuardo-tec%C3%BAn-542b4b3a4/)
 
-[![](https://img.shields.io/badge/CurseForge-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/members/navierhz/projects) [![](https://img.shields.io/badge/MCPEDL-000000?style=for-the-badge&logo=minecraft&logoColor=white)](https://mcpedl.com/user/navierhz/)
+[![](https://img.shields.io/badge/PORTFOLIO-3EB489?style=for-the-badge&logo=minecraft&logoColor=white)](https://randolh.github.io/portfolio/) [![](https://img.shields.io/badge/CurseForge-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/members/navierhz/projects) [![](https://img.shields.io/badge/MCPEDL-000000?style=for-the-badge&logo=minecraft&logoColor=white)](https://mcpedl.com/user/navierhz/)
 </h1>
 
 ## 🚀 Mi nombre es Randolh Estuardo Tecún
@@ -55,7 +55,11 @@ Soy un **Junior Full-Stack Developer** apasionado por la resolución de problema
 ## 📊 GitHub Stats
 
 <h2 align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=randolh&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact" /><br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api?username=randolh&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false" /><br/><br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=randolh&theme=tokyonight&hide_border=false" />
 </h2>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Randolh&theme=tokyonight" alt="Profile details" width="98%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Randolh&theme=tokyonight" alt="Repos per language" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Randolh&theme=tokyonight" alt="Most commit language" width="49%" />
+</div>
