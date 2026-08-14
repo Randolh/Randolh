@@ -10,6 +10,12 @@
 [![](https://img.shields.io/badge/PORTFOLIO-3EB489?style=for-the-badge&logo=minecraft&logoColor=white)](https://randolh.github.io/portfolio/) [![](https://img.shields.io/badge/CurseForge-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/members/navierhz/projects) [![](https://img.shields.io/badge/MCPEDL-000000?style=for-the-badge&logo=minecraft&logoColor=white)](https://mcpedl.com/user/navierhz/)
 </h1>
 
+<div align="center">
+  <a href="https://github.com/Randolh">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=800&color=22C55E&center=true&vCenter=true&width=980&lines=Junior+Full-Stack+Developer;React+%2B+Node.js+%2B+Python;HTML+%2B+CSS+%2B+JavaScript;MySQL+%2B+MongoDB+%2B+Supabase;Minecraft+Bedrock+Add-ons+(Script+API+%26+JSON+UI);Linux+Enthusiast" alt="Typing SVG" />
+  </a>
+</div>
+
 ## 🚀 Mi nombre es Randolh Estuardo Tecún
 
 Soy un **Junior Full-Stack Developer** apasionado por la resolución de problemas y la automatización. Actualmente me formo en software de alto rendimiento, combinando mi experiencia previa en hardware con el desarrollo de aplicaciones modernas.
@@ -54,9 +60,17 @@ Soy un **Junior Full-Stack Developer** apasionado por la resolución de problema
 
 ## 📊 GitHub Stats
 
-<h2 align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=randolh&theme=tokyonight&hide_border=false" />
-</h2>
+<div align="center">
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com?user=Randolh&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Randolh&theme=tokyo-night&hide_border=true&radius=10&area=true&custom_title=Contribuciones%20recientes" alt="Contribution graph" width="98%" />
+</div>
+
+<br />
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Randolh&theme=tokyonight" alt="Profile details" width="98%" />
